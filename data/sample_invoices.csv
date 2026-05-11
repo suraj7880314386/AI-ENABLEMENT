@@ -1,0 +1,8 @@
+invoice_no,client_name,amount_due,due_date,contact_email,follow_up_count,payment_link
+INV-2025-001,Rajesh Kapoor,45000,2026-05-02,rajesh.kapoor@example.com,0,https://pay.tci.com/INV-2025-001
+INV-2025-002,Priya Sharma,120000,2026-04-25,priya.sharma@globaltours.com,1,https://pay.tci.com/INV-2025-002
+INV-2025-003,Ahmed Al-Rashid,78500,2026-04-18,ahmed@middleeasttours.ae,2,https://pay.tci.com/INV-2025-003
+INV-2025-004,Sunita Mehta,250000,2026-04-09,sunita.mehta@luxejourneys.in,3,https://pay.tci.com/INV-2025-004
+INV-2025-005,Thomas Weber,95000,2026-03-28,thomas.weber@europetours.de,4,https://pay.tci.com/INV-2025-005
+INV-2025-006,Anita Desai,32000,2026-05-07,anita.desai@delhitravel.com,0,https://pay.tci.com/INV-2025-006
+INV-2025-007,Marco Rossi,185000,2026-04-20,marco.rossi@italiatours.it,2,https://pay.tci.com/INV-2025-007
